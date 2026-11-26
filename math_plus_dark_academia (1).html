@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MATH+ | Aqlli matematika olami</title>
+<style>
+:root{--bg:#000000;--panel:#080808;--panel2:#101010;--line:#333333;--text:#ffffff;--muted:#cfcfcf;--#ffffff:#ffffff;--#ffffff:#ffffff;--#ffffff:#ffffff;--#ffffff:#ffffff;--#ffffff:#ffffff}
+*{box-sizing:border-box}body{margin:0;background:#000000;color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{padding:25px 16px;border-right:1px solid var(--line);background:#050505;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 28px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--#ffffff),var(--#ffffff));display:grid;place-items:center;font-size:23px;font-weight:900;color:#101010;box-shadow:0 8px 28px #ffffff45}.brand b{font-size:21px;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.5px}.nav-label{color:#737373;font-size:10px;font-weight:800;letter-spacing:1.7px;padding:10px 12px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;color:#b5b5b5;text-align:left;padding:12px;border-radius:12px;display:flex;gap:12px;align-items:center}.nav button:hover,.nav button.active{background:linear-gradient(90deg,#ffffff25,#ffffff15);color:white}.nav button.active{box-shadow:inset 3px 0 var(--#ffffff)}.nav span{font-size:18px;width:23px;text-align:center}.side-bottom{position:absolute;bottom:22px;left:25px;right:25px;color:var(--muted);font-size:12px}.main{padding:28px clamp(18px,4vw,54px);max-width:1500px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:15px}.eyebrow{color:var(--#ffffff);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.topbar h1{font-size:27px;margin:3px 0 0}.user{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);padding:8px 13px;border-radius:15px}.avatar{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#ffffff,#ffffff);display:grid;place-items:center;font-weight:800}.muted{color:var(--muted)}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0}.card,.stat{background:#080808;border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:0 12px 35px #0002}.stat{display:flex;align-items:center;gap:13px}.stat-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:20px;background:#ffffff20}.stat strong{display:block;font-size:24px;line-height:1.2}.stat small{color:var(--muted)}.hero{display:grid;grid-template-columns:1.5fr .8fr;gap:17px}.hero-main{padding:28px;background:linear-gradient(120deg,#080808,#111111 75%,#050505);border:1px solid #525252;border-radius:22px;position:relative;overflow:hidden}.hero-main:after{content:"π";position:absolute;right:30px;top:-35px;font-size:190px;color:#ffffff0b;font-weight:900}.hero-main h2{font-size:30px;max-width:520px;line-height:1.2;margin:12px 0}.hero-main p{color:#cacaca;max-width:520px}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;background:linear-gradient(100deg,var(--#ffffff),#8d8d8d);color:white;box-shadow:0 7px 20px #ffffff30}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}.btn.secondary{background:#171717;color:#e5e5e5;border:1px solid #474747;box-shadow:none}.btn.success{background:linear-gradient(100deg,#888888,#b8b8b8)}.btn.small{padding:8px 11px;font-size:13px}.hero-side{display:grid;align-content:space-between;background:#080808;border-color:#4b4b4b}.hero-side .big{font-size:42px;font-weight:850;color:var(--#ffffff)}.section-head{display:flex;justify-content:space-between;align-items:end;margin:28px 0 13px;gap:12px}.section-head h2{margin:0;font-size:20px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.courses{grid-template-columns:repeat(3,minmax(0,1fr))}.course{cursor:pointer;transition:.2s}.course:hover{transform:translateY(-3px);border-color:#737373}.course-icon{font-size:26px;width:49px;height:49px;border-radius:15px;display:grid;place-items:center;background:#ffffff20;margin-bottom:13px}.course h3{margin:0 0 5px}.course p{font-size:13px;color:var(--muted);margin:0 0 14px}.progress{height:7px;background:#333333;border-radius:9px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--#ffffff),var(--#ffffff));border-radius:9px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.page{display:none}.page.active{display:block}.two{grid-template-columns:1fr 1fr}.formula-list{display:grid;gap:12px}.formula{padding:17px;border-radius:15px;background:#080808;border:1px solid var(--line)}.formula .eq{font-size:24px;color:#c4c4c4;font-weight:750;margin:9px 0}.tag{font-size:11px;padding:4px 8px;border-radius:20px;background:#ffffff24;color:#c2c2c2}.field{width:100%;background:#050505;border:1px solid #404040;color:white;padding:11px 12px;border-radius:11px;outline:none}.field:focus{border-color:var(--#ffffff)}.question{font-size:19px;font-weight:750;margin:12px 0 16px}.answers{display:grid;gap:9px}.answer{padding:12px 14px;text-align:left;color:#ededed;background:#101010;border:1px solid #404040;border-radius:12px}.answer:hover{border-color:var(--#ffffff);background:#262626}.answer.chosen{border-color:var(--#ffffff);background:#2d2d2d}.answer.correct{border-color:var(--#ffffff);background:#303030}.answer.wrong{border-color:var(--#ffffff);background:#272727}.feedback{padding:12px;border-radius:12px;background:#262626;color:#e6e6e6;margin-top:13px}.game-grid{grid-template-columns:repeat(3,1fr)}.game-tile{min-height:170px;display:flex;flex-direction:column;justify-content:space-between}.game-tile .emoji{font-size:33px}.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.memory-card{min-height:90px;border:1px solid #464646;background:linear-gradient(145deg,#111111,#080808);border-radius:13px;color:white;font-size:22px;font-weight:800}.memory-card.revealed{background:#111111;border-color:var(--#ffffff);font-size:15px}.memory-card.matched{background:#2f2f2f;border-color:var(--#ffffff);color:#dcdcdc}.table{width:100%;border-collapse:collapse}.table td,.table th{padding:12px;text-align:left;border-bottom:1px solid var(--line)}.table th{color:var(--muted);font-size:12px}.bar-chart{height:180px;display:flex;align-items:end;gap:14px;padding:10px 4px 0}.bar{flex:1;min-width:18px;border-radius:8px 8px 2px 2px;background:linear-gradient(0deg,#5e5e5e,var(--#ffffff));position:relative}.bar span{position:absolute;bottom:-25px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--muted)}.toast{position:fixed;right:20px;bottom:20px;background:#111111;border:1px solid #626262;padding:13px 17px;border-radius:12px;display:none;z-index:10}.footer-note{font-size:12px;color:var(--muted);margin-top:18px}.mobile-menu{display:none}
+@media(max-width:950px){.app{grid-template-columns:1fr}.sidebar{height:auto;position:relative;padding:12px 16px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 5px 10px}.nav-label,.side-bottom{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px}.main{padding:20px}.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.courses,.game-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topbar h1{font-size:22px}.user .who{display:none}.stats{gap:9px}.stat{padding:12px}.stat strong{font-size:20px}.hero-main{padding:20px}.hero-main h2{font-size:25px}.courses,.game-grid,.two{grid-template-columns:1fr}.memory-grid{grid-template-columns:repeat(3,1fr)}.main{padding:15px}}
+</style>
+
+
+
+
+<style id="dark-academia-theme">
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+:root{
+ --bg:#17120f;--panel:#211915;--panel2:#2b211b;--line:#4b382d;
+ --text:#f2e7d5;--muted:#b9a894;--purple:#a66b72;--cyan:#c5a46d;
+ --green:#a7a17b;--pink:#b8797c;--yellow:#d2b477;
+ color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{
+ background:
+ radial-gradient(ellipse at 8% 0%,rgba(113,57,59,.22),transparent 36%),
+ radial-gradient(ellipse at 92% 12%,rgba(151,119,72,.13),transparent 32%),
+ #17120f!important;
+ color:var(--text)!important;
+ font-family:'DM Sans',sans-serif!important;
+}
+h1,h2,h3,h4,.logo,.brand,.hero h1,.hero h2,.section-title{
+ font-family:'Playfair Display',Georgia,serif!important;
+ letter-spacing:.01em;
+}
+header,.topbar,.sidebar,aside,.nav{
+ background:rgba(29,21,17,.94)!important;
+ border-color:#4b382d!important;
+}
+.card,.stat,.formula,.hero-main,.hero-side,.course-card,.panel{
+ background:linear-gradient(145deg,rgba(49,36,29,.98),rgba(32,24,20,.98))!important;
+ border:1px solid rgba(166,123,91,.35)!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.22),inset 0 1px rgba(255,239,214,.035)!important;
+ border-radius:18px!important;
+}
+button,.btn{
+ background:linear-gradient(135deg,#87565a,#633d42)!important;
+ color:#fff3e4!important;
+ border:1px solid #a16d6c!important;
+ border-radius:12px!important;
+ box-shadow:0 5px 14px rgba(0,0,0,.18);
+ transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
+}
+button:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.tag,.badge{
+ background:rgba(190,155,105,.13)!important;
+ color:#dfc18d!important;
+ border:1px solid rgba(190,155,105,.32)!important;
+}
+a{color:#d5b77f!important}
+input,select,textarea,.field{
+ background:#17120f!important;color:#f2e7d5!important;
+ border:1px solid #5a4436!important;border-radius:11px!important;
+}
+input::placeholder,textarea::placeholder{color:#988574!important}
+.muted,small,.muted-text{color:#b9a894!important}
+hr,.divider{border-color:#4b382d!important}
+.avatar,.course-icon,.stat-icon{
+ background:linear-gradient(145deg,#624044,#382a25)!important;
+ color:#ead7b7!important;border:1px solid #98706a!important;
+}
+.feedback{background:#30251d!important;color:#f2e7d5!important;border:1px solid #806344!important;border-radius:14px}
+.progress,.progress-bar{background:#49372d!important}
+.progress-fill{background:linear-gradient(90deg,#87565a,#c5a46d)!important}
+::selection{background:#87565a;color:#fff}
+*{scrollbar-color:#79584a #17120f}
+@media(max-width:700px){
+ .card,.stat,.formula{border-radius:15px!important}
+}
+</style>
+
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">∑</div><div><b>MATH+</b><small>AQLLI MATEMATIKA OLAMI</small></div></div>
+ <div class="nav-label">ASOSIY MENYU</div>
+ <nav class="nav" id="nav">
+  <button class="active" data-page="home"><span>⌂</span> Bosh sahifa</button>
+  <button data-page="formulas"><span>ƒ</span> Formula olami</button>
+  <button data-page="tests"><span>◈</span> Test arena</button>
+  <button data-page="games"><span>♟</span> O‘yinlar</button>
+  <button data-page="shop"><span>🪙</span> Coin do‘koni</button>
+  <button data-page="memory"><span>◉</span> Xotira murabbiyi</button>
+  <button data-page="statistics"><span>▥</span> Natijalar</button>
+  <button data-page="shop"><span>🪙</span> Coin do‘koni</button>
+  <button data-page="premium"><span>✦</span> MATH+ Premium</button>
+  <button data-page="teacher"><span>✦</span> O‘qituvchi kabineti</button>
+ </nav>
+ <div class="side-bottom">✧ Har kuni ozgina mashq — katta natija.</div>
+</aside>
+<main class="main">
+ <header class="topbar"><div><div class="eyebrow">BILIMINGNI KUCHAYTIR</div><h1 id="pageTitle">Xush kelibsan, matematik! 👋</h1></div><div class="user"><div class="avatar">M</div><div class="who"><b>O‘quvchi</b><div class="muted" style="font-size:11px">8–9-sinf · Tadqiqotchi</div></div><span style="color:var(--#ffffff);font-weight:800">🪙 <b id="coinHeader">0</b></span></div></header>
+
+<section class="page active" id="home">
+ <div class="hero">
+  <div class="hero-main"><span class="tag">BUGUNGI MAQSAD: 15 DAQIQA</span><h2>Matematikani o‘yna, tushun va eslab qol!</h2><p>Formulalarni kashf et, qiziqarli sinovlardan o‘t va o‘z bilim darajangni kundan-kunga oshir.</p><button class="btn" onclick="go('tests')">Mashqni boshlash →</button></div>
+  <div class="card hero-side"><div><span class="muted">SENING TAJRIBA BALLARING</span><div class="big" id="heroXP">120 XP</div><div class="muted">Har bir to‘g‘ri javob seni yangi marraga olib boradi.</div></div><div class="row"><span>⚡ 3 kunlik faollik</span><span class="tag">Faol</span></div></div>
+ </div>
+ <div class="grid stats">
+  <div class="stat"><div class="stat-icon">✧</div><div><strong id="xpStat">120</strong><small>Jami XP</small></div></div>
+  <div class="stat"><div class="stat-icon">✓</div><div><strong id="correctStat">0</strong><small>To‘g‘ri javob</small></div></div>
+  <div class="stat"><div class="stat-icon">▤</div><div><strong id="formulaStat">8</strong><small>Formulalar</small></div></div>
+  <div class="stat"><div class="stat-icon">♜</div><div><strong id="levelStat">1</strong><small>Daraja</small></div></div>
+  <div class="stat"><div class="stat-icon">🪙</div><div><strong id="coinStat">0</strong><small>Coin</small></div></div>
+ </div>
+ <div class="section-head"><div><h2>O‘quv yo‘nalishlari</h2><p>O‘zingga kerakli bo‘limni tanla</p></div><span class="tag">8–9-sinflar</span></div>
+ <div class="grid courses">
+  <div class="card course" onclick="go('formulas')"><div class="course-icon">ƒ</div><h3>Formula olami</h3><p>Algebra va geometriyaning muhim formulalari.</p><div class="progress"><i style="width:65%"></i></div></div>
+  <div class="card course" onclick="go('tests')"><div class="course-icon">◈</div><h3>Test arena</h3><p>Bilimingni savollar yordamida tekshir.</p><div class="progress"><i style="width:35%"></i></div></div>
+  <div class="card course" onclick="go('games')"><div class="course-icon">♟</div><h3>Matematik o‘yinlar</h3><p>O‘ynab o‘rgan, yulduzlarni qo‘lga kirit.</p><div class="progress"><i style="width:20%"></i></div></div>
+ </div>
+ <p class="footer-note">MATH+ prototipi · Natijalar ushbu brauzerda saqlanadi.</p>
+</section>
+
+<section class="page" id="formulas">
+ <div class="section-head"><div><h2>📚 Formula olami</h2><p>Formulani ko‘r, tushun va misolda qo‘lla.</p></div><select class="field" style="max-width:170px" id="formulaFilter" onchange="renderFormulas()"><option value="all">Barcha mavzular</option><option value="Algebra">Algebra</option><option value="Geometriya">Geometriya</option><option value="Foizlar">Foizlar</option></select></div>
+ <div class="formula-list" id="formulaList"></div>
+</section>
+
+<section class="page" id="tests">
+ <div class="section-head"><div><h2>🎯 Test arena</h2><p>Har bir savol — yangi imkoniyat. To‘g‘ri javob uchun +10 XP!</p></div><span class="tag" id="testCounter">1 / 8</span></div>
+ <div class="card" style="max-width:780px;margin:auto" id="quizCard">
+  <div class="row"><span class="tag">8–9-SINF · ARALASH TEST</span><span class="muted" id="quizScore">Hisob: 0</span></div>
+  <div class="progress" style="margin-top:15px"><i id="quizProgress" style="width:12.5%"></i></div>
+  <div class="question" id="questionText"></div><div class="answers" id="answerList"></div><div id="feedback"></div>
+  <div class="row" style="margin-top:18px"><span class="muted" id="questionHint">Javobni tanla</span><button class="btn" id="nextQuestion" disabled onclick="nextQ()">Keyingi savol →</button></div>
+ </div>
+</section>
+
+<section class="page" id="games">
+ <div class="section-head"><div><h2>🕹 Matematik o‘yinlar</h2><p>O‘yin orqali o‘rganish va bilimni mustahkamlash.</p></div></div>
+ <div class="grid game-grid">
+  <div class="card game-tile"><div><div class="emoji">🧩</div><h3>Formula juftligini top</h3><p class="muted">Formula va nomini moslashtir.</p></div><button class="btn small" onclick="startMemoryGame()">O‘yinni boshlash</button></div>
+  <div class="card game-tile"><div><div class="emoji">⚡</div><h3>Tezkor hisob</h3><p class="muted">5 ta tezkor misolni yech.</p></div><button class="btn small" onclick="startSpeed()">O‘yinni boshlash</button></div>
+  <div class="card game-tile"><div><div class="emoji">🔍</div><h3>Xatoni top</h3><p class="muted">Yechimdagi xatoni aniqlashni mashq qil.</p></div></div>
+ </div>
+ <div class="card" id="gameArea" style="margin-top:17px"><h3>🎮 O‘yin maydoni</h3><p class="muted">Yuqoridagi o‘yinlardan birini tanla. Har bir urinish bilim va tajriba beradi.</p></div>
+</section>
+
+
+<section class="page" id="shop">
+ <div class="section-head"><div><h2>🪙 Coin do‘koni</h2><p>O‘yinlarda yutgan coinlaringni foydali matematik yordamchilarga almashtir.</p></div><span class="tag">MATH+ MARKET</span></div>
+ <div class="card" style="background:linear-gradient(120deg,#101010,#050505);margin-bottom:16px">
+  <div class="row"><div><span class="muted">SENING HAMYONING</span><div style="font-size:36px;font-weight:900;color:var(--#ffffff)" id="walletCoins">0 🪙</div><div class="muted">Coinlar o‘yinlardagi natijalaring uchun beriladi.</div></div><div style="font-size:50px">🏆</div></div>
+ </div>
+ <div class="grid courses" id="shopItems">
+  <div class="card"><div class="course-icon">📐</div><span class="tag">25 coin</span><h3>Formula kartasi</h3><p>Kerakli mavzudagi asosiy formulalar va qachon ishlatilishi.</p><button class="btn small" onclick="buyItem('formula',25)">Sotib olish</button></div>
+  <div class="card"><div class="course-icon">💡</div><span class="tag">15 coin</span><h3>Aqlli ishora</h3><p>Masalani yechish uchun birinchi qadamga yordam beruvchi maslahat.</p><button class="btn small" onclick="buyItem('hint',15)">Sotib olish</button></div>
+  <div class="card"><div class="course-icon">🧭</div><span class="tag">35 coin</span><h3>Yechim yo‘riqnomasi</h3><p>Misolni bosqichma-bosqich qanday yechishni ko‘rsatadi.</p><button class="btn small" onclick="buyItem('steps',35)">Sotib olish</button></div>
+  <div class="card"><div class="course-icon">⏱️</div><span class="tag">20 coin</span><h3>Vaqt bonusi</h3><p>Tezkor mashqda qo‘shimcha vaqt olish imkoniyati.</p><button class="btn small" onclick="buyItem('time',20)">Sotib olish</button></div>
+  <div class="card"><div class="course-icon">🎯</div><span class="tag">30 coin</span><h3>Ikkinchi imkoniyat</h3><p>Testdagi bitta savolni qayta javoblash imkoniyati.</p><button class="btn small" onclick="buyItem('retry',30)">Sotib olish</button></div>
+  <div class="card"><div class="course-icon">🧠</div><span class="tag">40 coin</span><h3>Xotira to‘plami</h3><p>Eng kerakli algebra va geometriya formulalari jamlanmasi.</p><button class="btn small" onclick="buyItem('memory',40)">Sotib olish</button></div>
+ </div>
+ <div class="card" style="margin-top:16px"><div class="row"><h3>🎒 Mening yordamchilarim</h3><span class="tag">Sotib olinganlar</span></div><div id="inventory" class="muted">Hozircha yordamchi sotib olinmagan.</div></div>
+ <div class="card" id="shopResult" style="display:none;margin-top:16px"></div>
+</section>
+\n<section class="page" id="memory">
+ <div class="section-head"><div><h2>🧠 Xotira murabbiyi</h2><p>Faol eslash va oraliqli takrorlash: avval esla, keyin javobni tekshir.</p></div><span class="tag">Smart Recall</span></div>
+ <div class="grid two">
+  <div class="card"><div class="row"><span class="tag">BUGUNGI KARTOCHKA</span><span class="muted" id="memoryCount">1 / 5</span></div><div style="font-size:44px;text-align:center;margin:25px 0 10px">🧠</div><h2 style="text-align:center" id="memoryPrompt">Pifagor teoremasi qanday yoziladi?</h2><div id="memoryAnswer" style="display:none;text-align:center;padding:15px;color:#c4c4c4;font-size:22px;font-weight:800">a² + b² = c²</div><button class="btn" style="width:100%;margin-top:20px" id="revealMemory" onclick="revealMemory()">Javobni ko‘rsat</button><div id="memoryRating" style="display:none;gap:8px;margin-top:12px"><button class="btn secondary" style="flex:1" onclick="rateMemory(false)">Qiyin</button><button class="btn success" style="flex:1" onclick="rateMemory(true)">Esladim ✓</button></div></div>
+  <div class="card"><h3>Takrorlash rejasi</h3><p class="muted">O‘zing qiynalgan kartochkalarni ko‘proq takrorla. Oson eslanganlari keyinroq qaytadi.</p><div class="row" style="margin:20px 0"><span>Bugun</span><b id="dueToday">5 ta karta</b></div><div class="progress"><i style="width:20%"></i></div><p class="footer-note">Tavsiya: formulani javobga qaramasdan xotiradan aytib ko‘r.</p></div>
+ </div>
+</section>
+
+<section class="page" id="statistics">
+ <div class="section-head"><div><h2>📊 Natijalar va yutuqlar</h2><p>O‘z rivojlanishingni kuzat.</p></div><button class="btn secondary small" onclick="resetStats()">Statistikani tozalash</button></div>
+ <div class="grid stats"><div class="stat"><div class="stat-icon">✧</div><div><strong id="sXP">120</strong><small>XP ball</small></div></div><div class="stat"><div class="stat-icon">✓</div><div><strong id="sCorrect">0</strong><small>To‘g‘ri javob</small></div></div><div class="stat"><div class="stat-icon">◎</div><div><strong id="sAccuracy">—</strong><small>Aniqlik</small></div></div><div class="stat"><div class="stat-icon">♜</div><div><strong id="sLevel">1</strong><small>Daraja</small></div></div></div>
+ <div class="grid two"><div class="card"><h3>Haftalik faollik</h3><p class="muted">Mashq ballari (namunaviy ko‘rinish)</p><div class="bar-chart"><div class="bar" style="height:38%"><span>Du</span></div><div class="bar" style="height:65%"><span>Se</span></div><div class="bar" style="height:48%"><span>Ch</span></div><div class="bar" style="height:85%"><span>Pa</span></div><div class="bar" style="height:55%"><span>Ju</span></div><div class="bar" style="height:72%"><span>Sh</span></div><div class="bar" style="height:25%"><span>Ya</span></div></div></div><div class="card"><h3>Yutuqlar</h3><div class="row" style="padding:12px 0;border-bottom:1px solid var(--line)"><span>🌱 Birinchi qadam</span><span class="tag">Ochildi</span></div><div class="row" style="padding:12px 0;border-bottom:1px solid var(--line)"><span>🎯 10 ta to‘g‘ri javob</span><span class="tag" id="badge10">Qulfda</span></div><div class="row" style="padding:12px 0"><span>🏆 500 XP</span><span class="tag" id="badge500">Qulfda</span></div></div></div>
+</section>
+
+
+<section class="page" id="shop">
+ <div class="section-head"><div><h2>🪙 Coin do‘koni</h2><p>O‘yinlarda yutgan coinlaringni foydali o‘quv vositalariga almashtir.</p></div><span class="tag">Balansing: <b id="shopCoins">0</b> 🪙</span></div>
+ <div class="grid courses">
+  <div class="card"><div class="course-icon">💡</div><h3>Maslahat kartasi</h3><p>Murakkab savol uchun kichik ishora ol.</p><div class="row"><b>20 🪙</b><button class="btn small" onclick="buyItem('hint',20)">Sotib olish</button></div></div>
+  <div class="card"><div class="course-icon">📐</div><h3>Formula tezkor varaqasi</h3><p>Eng kerakli algebra va geometriya formulalari jamlanmasi.</p><div class="row"><b>35 🪙</b><button class="btn small" onclick="buyItem('sheet',35)">Sotib olish</button></div></div>
+  <div class="card"><div class="course-icon">🧮</div><h3>Yechim bosqichlari</h3><p>Misolni qanday tartibda yechishni ko‘rsatuvchi qo‘llanma.</p><div class="row"><b>45 🪙</b><button class="btn small" onclick="buyItem('steps',45)">Sotib olish</button></div></div>
+  <div class="card"><div class="course-icon">🎨</div><h3>Maxsus profil belgisi</h3><p>Profiling uchun “Matematika ustasi” belgisi.</p><div class="row"><b>60 🪙</b><button class="btn small" onclick="buyItem('badge',60)">Sotib olish</button></div></div>
+  <div class="card"><div class="course-icon">🔓</div><h3>Qo‘shimcha mashq to‘plami</h3><p>8–9-sinf uchun yangi mashq va masalalar.</p><div class="row"><b>50 🪙</b><button class="btn small" onclick="buyItem('practice',50)">Sotib olish</button></div></div>
+  <div class="card"><div class="course-icon">⏱</div><h3>Vaqt bonusı</h3><p>Tezkor hisob o‘yinida qo‘shimcha vaqt.</p><div class="row"><b>25 🪙</b><button class="btn small" onclick="buyItem('time',25)">Sotib olish</button></div></div>
+ </div>
+ <div class="card" style="margin-top:17px"><h3>🎒 Mening xaridlarim</h3><div id="inventory" class="muted">Hozircha xarid yo‘q.</div></div>
+</section>
+
+<section class="page" id="premium">
+ <div class="hero" style="grid-template-columns:1.2fr .8fr">
+  <div class="hero-main" style="background:linear-gradient(120deg,#080808,#080808);border-color:#ffffff">
+   <span class="tag">MATH+ PREMIUM</span><h2>Matematikani chuqurroq o‘rgan!</h2>
+   <p>Premium rejim — kengaytirilgan formulalar, yechim yo‘llari, maxsus masalalar va shaxsiy o‘quv rejasiga demo kirish.</p>
+   <button class="btn" onclick="activatePremium()">Premiumni faollashtirish · Demo</button>
+   <p class="footer-note">Bu prototipdagi sinov rejimi. Haqiqiy to‘lov amalga oshirilmaydi.</p>
+  </div>
+  <div class="card hero-side"><div><span class="muted">PREMIUM HOLATI</span><div class="big" id="premiumStatus" style="font-size:28px">BEPUL</div><p class="muted" id="premiumText">Hozir bepul rejimdasiz.</p></div><span class="tag">Demo obuna</span></div>
+ </div>
+ <div class="section-head"><div><h2>Premium a’zolarga ochiladigan imkoniyatlar</h2><p>Pullik versiya uchun taklif etilayotgan o‘quv funksiyalari.</p></div></div>
+ <div class="grid courses">
+  <div class="card"><div class="course-icon">📘</div><h3>150+ muhim formula</h3><p>Algebra, geometriya, funksiyalar va imtihonlar uchun formulalar.</p></div>
+  <div class="card"><div class="course-icon">🚀</div><h3>Tez yechish usullari</h3><p>Qisqa yo‘llar, qulay hisoblash usullari va tekshirish qadamlarini o‘rgan.</p></div>
+  <div class="card"><div class="course-icon">🧠</div><h3>Aqlli takrorlash</h3><p>Qiyin bo‘lgan mavzularni qayta mashq qilish uchun moslashtirilgan reja.</p></div>
+  <div class="card"><div class="course-icon">📝</div><h3>Maxsus masalalar</h3><p>Darajalar bo‘yicha tanlangan qo‘shimcha masalalar va izohli yechimlar.</p></div>
+  <div class="card"><div class="course-icon">📊</div><h3>Chuqur statistika</h3><p>Mavzu kesimida natijalar va o‘sish dinamikasini ko‘rish.</p></div>
+  <div class="card"><div class="course-icon">👩‍🏫</div><h3>O‘qituvchi resurslari</h3><p>Dars uchun tayyor mini-testlar va mashg‘ulot materiallari.</p></div>
+ </div>
+ <div class="card" style="margin-top:17px"><h3>Premium tezkor formula yordamchisi</h3><p class="muted">Misolni kiriting — prototip mavjud qoida asosida yechish yo‘lini ko‘rsatadi.</p><input id="solverInput" class="field" placeholder="Masalan: 2x + 6 = 14"><button class="btn" style="margin-top:12px" onclick="solveExample()">Yechish yo‘lini ko‘rsat</button><div id="solverOutput" style="margin-top:13px"></div></div>
+</section>
+<section class="page" id="teacher">
+ <div class="section-head"><div><h2>👩‍🏫 O‘qituvchi kabineti</h2><p>Sinf uchun mashg‘ulot rejasini tuzish va topshiriq yaratish.</p></div><span class="tag">Demo rejim</span></div>
+ <div class="grid two">
+  <div class="card"><h3>Topshiriq yaratish</h3><label class="muted">Topshiriq nomi</label><input class="field" id="taskName" placeholder="Masalan: Kvadrat tenglama"><label class="muted" style="display:block;margin-top:12px">Sinf</label><select class="field" id="taskGrade"><option>8-sinf</option><option>9-sinf</option><option>8–9-sinf</option></select><label class="muted" style="display:block;margin-top:12px">Izoh</label><input class="field" id="taskDesc" placeholder="O‘quvchilar nima bajaradi?"><button class="btn" style="margin-top:14px" onclick="addTask()">Topshiriqni saqlash</button></div>
+  <div class="card"><h3>O‘qituvchi uchun tavsiya</h3><ul class="muted" style="padding-left:20px"><li>Dars boshida 3 ta esga tushirish savoli bering.</li><li>Yangi formulani hayotiy misol bilan tushuntiring.</li><li>O‘quvchilarni kichik guruhlarda musobaqalashtiring.</li><li>Bir necha kundan keyin qayta test o‘tkazing.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:17px"><h3>Yaratilgan topshiriqlar</h3><div id="taskList" class="muted">Hozircha topshiriq yo‘q.</div></div>
+</section>
+</main></div><div class="toast" id="toast"></div>
+<script>
+const formulas=[
+{cat:"Algebra",name:"Yig‘indining kvadrati",eq:"(a + b)² = a² + 2ab + b²",desc:"Ikki son yig‘indisining kvadrati — birinchi son kvadrati, ikki baravar ko‘paytma va ikkinchi son kvadrati yig‘indisi.",example:"(x + 3)² = x² + 6x + 9"},
+{cat:"Algebra",name:"Ayirmaning kvadrati",eq:"(a − b)² = a² − 2ab + b²",desc:"Ayirmaning kvadratida o‘rta had manfiy bo‘ladi.",example:"(x − 4)² = x² − 8x + 16"},
+{cat:"Algebra",name:"Kvadrat tenglama diskriminanti",eq:"D = b² − 4ac",desc:"ax² + bx + c = 0 tenglamaning ildizlari sonini aniqlashga yordam beradi.",example:"D > 0 — ikkita; D = 0 — bitta; D < 0 — haqiqiy ildiz yo‘q."},
+{cat:"Algebra",name:"Kvadrat tenglama ildizlari",eq:"x = (−b ± √D) / 2a",desc:"Diskriminant manfiy bo‘lmaganda tenglama ildizlarini topish formulasi.",example:"Avval a, b, c ni aniqlab, D ni hisobla."},
+{cat:"Geometriya",name:"Pifagor teoremasi",eq:"a² + b² = c²",desc:"To‘g‘ri burchakli uchburchakda katetlar kvadratlari yig‘indisi gipotenuza kvadratiga teng.",example:"a=3, b=4 bo‘lsa, c=5."},
+{cat:"Geometriya",name:"To‘g‘ri to‘rtburchak yuzi",eq:"S = a × b",desc:"Yuza uzunlik va enning ko‘paytmasiga teng.",example:"5 sm × 6 sm = 30 sm²."},
+{cat:"Geometriya",name:"Doira yuzi",eq:"S = πr²",desc:"r — radius, π taxminan 3,14 ga teng.",example:"r=2 sm bo‘lsa, S≈12,56 sm²."},
+{cat:"Foizlar",name:"Sonning p foizi",eq:"N × p / 100",desc:"Sonning foizini topish uchun sonni foiz miqdoriga ko‘paytirib, 100 ga bo‘lamiz.",example:"200 ning 15 foizi = 200×15/100 = 30."}
+];
+const quiz=[
+{q:"Yig‘indining kvadrati formulasi qaysi?",a:["a²+b²","a²+2ab+b²","a²−b²"],c:1,e:"(a+b)² = a²+2ab+b²."},
+{q:"Pifagor teoremasida c nimani bildiradi?",a:["Katet","Balandlik","Gipotenuza"],c:2,e:"c — to‘g‘ri burchakli uchburchakning gipotenuzasi."},
+{q:"6 × 7 nechaga teng?",a:["42","36","48"],c:0,e:"6×7=42."},
+{q:"100 ning 25 foizi qancha?",a:["20","25","40"],c:1,e:"100×25/100=25."},
+{q:"To‘g‘ri to‘rtburchak yuzi formulasi?",a:["S=a+b","S=2(a+b)","S=a×b"],c:2,e:"Yuza uzunlik va en ko‘paytmasi bilan topiladi."},
+{q:"D = b² − 4ac nimani topadi?",a:["Perimetr","Diskriminant","Yuza"],c:1,e:"Bu kvadrat tenglama diskriminanti."},
+{q:"π ning taxminiy qiymati qaysi?",a:["3,14","2,14","4,13"],c:0,e:"π≈3,14."},
+{q:"2x + 6 = 14 bo‘lsa, x nechaga teng?",a:["3","4","5"],c:1,e:"2x=8, demak x=4."}
+];
+const memoryCards=[{q:"Pifagor teoremasi",a:"a² + b² = c²"},{q:"Doira yuzi",a:"S = πr²"},{q:"Yig‘indining kvadrati",a:"(a+b)² = a²+2ab+b²"},{q:"To‘g‘ri to‘rtburchak yuzi",a:"S = a×b"},{q:"Diskriminant",a:"D = b²−4ac"}];
+let state=JSON.parse(localStorage.getItem("mathplus")||'{"xp":120,"correct":0,"attempts":0,"level":1,"coins":0,"inventory":{}}');
+state.coins=state.coins||0;state.inventory=state.inventory||{};
+let qi=0,answered=false,quizCorrect=0,memIndex=0,memDone=0,matched=0,firstCard=null,lock=false;
+function save(){localStorage.setItem("mathplus",JSON.stringify(state));updateStats()}
+function updateStats(){let level=Math.floor(state.xp/250)+1;document.getElementById("xpStat").textContent=state.xp;document.getElementById("heroXP").textContent=state.xp+" XP";document.getElementById("correctStat").textContent=state.correct;document.getElementById("levelStat").textContent=level;document.getElementById("sXP").textContent=state.xp;document.getElementById("sCorrect").textContent=state.correct;document.getElementById("sLevel").textContent=level;let cs=document.getElementById("coinStat");if(cs)cs.textContent=state.coins;let wc=document.getElementById("walletCoins");if(wc)wc.textContent=state.coins+" 🪙";document.getElementById("sAccuracy").textContent=state.attempts?Math.round(state.correct/state.attempts*100)+"%":"—";document.getElementById("badge10").textContent=state.correct>=10?"Ochildi":"Qulfda";document.getElementById("badge500").textContent=state.xp>=500?"Ochildi":"Qulfda"}
+function toast(t){let x=document.getElementById("toast");x.textContent=t;x.style.display="block";setTimeout(()=>x.style.display="none",2300)}
+const titles={home:"Xush kelibsan, matematik! 👋",formulas:"Formula olami",tests:"Test arena",games:"Matematik o‘yinlar",shop:"Coin do‘koni",memory:"Xotira murabbiyi",statistics:"Natijalar va yutuqlar",shop:"Coin do‘koni",premium:"MATH+ Premium",teacher:"O‘qituvchi kabineti"};
+function go(p){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id===p));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===p));document.getElementById("pageTitle").textContent=titles[p];if(p==="tests"&&document.getElementById("questionText").textContent==="")renderQ();window.scrollTo({top:0,behavior:"smooth"})}
+document.getElementById("nav").addEventListener("click",e=>{let b=e.target.closest("button[data-page]");if(b)go(b.dataset.page)});
+function renderFormulas(){let f=document.getElementById("formulaFilter").value;document.getElementById("formulaList").innerHTML=formulas.filter(x=>f==="all"||x.cat===f).map(x=>`<article class="formula"><div class="row"><span class="tag">${x.cat}</span><span class="muted" style="font-size:12px">MATH+ FORMULA</span></div><h3>${x.name}</h3><div class="eq">${x.eq}</div><p class="muted">${x.desc}</p><div style="background:#151515;padding:10px 13px;border-radius:10px"><span style="color:var(--#ffffff)">Misol:</span> ${x.example}</div></article>`).join("")}
+function renderQ(){let q=quiz[qi];answered=false;document.getElementById("testCounter").textContent=(qi+1)+" / "+quiz.length;document.getElementById("quizProgress").style.width=((qi+1)/quiz.length*100)+"%";document.getElementById("questionText").textContent=(qi+1)+". "+q.q;document.getElementById("quizScore").textContent="Hisob: "+quizCorrect;document.getElementById("feedback").innerHTML="";document.getElementById("questionHint").textContent="Javobni tanla";document.getElementById("nextQuestion").disabled=true;document.getElementById("nextQuestion").textContent=qi===quiz.length-1?"Yakunlash ✓":"Keyingi savol →";document.getElementById("answerList").innerHTML=q.a.map((a,i)=>`<button class="answer" onclick="chooseAnswer(${i})">${["A","B","C"][i]}. ${a}</button>`).join("")}
+function chooseAnswer(i){if(answered)return;answered=true;let q=quiz[qi],buttons=[...document.querySelectorAll(".answer")];buttons.forEach((b,j)=>{b.disabled=true;if(j===q.c)b.classList.add("correct");if(j===i&&i!==q.c)b.classList.add("wrong")});state.attempts++;if(i===q.c){quizCorrect++;state.correct++;state.xp+=10;state.coins+=2;document.getElementById("feedback").innerHTML='<div class="feedback">✓ Barakalla! +10 XP va +2 coin. '+q.e+'</div>'}else document.getElementById("feedback").innerHTML='<div class="feedback" style="background:#242424;color:#d1d1d1">Yana bir bor urinib ko‘r! '+q.e+'</div>';save();document.getElementById("quizScore").textContent="Hisob: "+quizCorrect;document.getElementById("questionHint").textContent="Javob qayd etildi";document.getElementById("nextQuestion").disabled=false}
+function nextQ(){if(!answered)return;if(qi<quiz.length-1){qi++;renderQ()}else{document.getElementById("quizCard").innerHTML=`<div style="text-align:center;padding:25px"><div style="font-size:55px">🏆</div><h2>Test yakunlandi!</h2><div style="font-size:38px;color:var(--#ffffff);font-weight:850">${quizCorrect} / ${quiz.length}</div><p class="muted">To‘g‘ri javoblar soni</p><button class="btn" onclick="restartQuiz()">Qayta ishlash</button></div>`}}
+function restartQuiz(){qi=0;quizCorrect=0;document.getElementById("quizCard").innerHTML='<div class="row"><span class="tag">8–9-SINF · ARALASH TEST</span><span class="muted" id="quizScore">Hisob: 0</span></div><div class="progress" style="margin-top:15px"><i id="quizProgress" style="width:12.5%"></i></div><div class="question" id="questionText"></div><div class="answers" id="answerList"></div><div id="feedback"></div><div class="row" style="margin-top:18px"><span class="muted" id="questionHint">Javobni tanla</span><button class="btn" id="nextQuestion" disabled onclick="nextQ()">Keyingi savol →</button></div>';renderQ()}
+function revealMemory(){document.getElementById("memoryAnswer").style.display="block";document.getElementById("revealMemory").style.display="none";document.getElementById("memoryRating").style.display="flex"}
+function rateMemory(easy){if(easy){state.xp+=5;state.coins+=3;toast("+5 XP va +3 coin — yaxshi eslading!")}else toast("Bu kartani yana takrorlaymiz.");save();memDone++;memIndex=(memIndex+1)%memoryCards.length;let c=memoryCards[memIndex];document.getElementById("memoryPrompt").textContent=c.q+" qanday yoziladi?";document.getElementById("memoryAnswer").textContent=c.a;document.getElementById("memoryAnswer").style.display="none";document.getElementById("revealMemory").style.display="block";document.getElementById("memoryRating").style.display="none";document.getElementById("memoryCount").textContent=(memDone%memoryCards.length+1)+" / 5";document.getElementById("dueToday").textContent=Math.max(0,5-memDone%6)+" ta karta"}
+function startMemoryGame(){let pairs=[["a²+b²=c²","Pifagor"],["S=πr²","Doira yuzi"],["D=b²−4ac","Diskriminant"],["S=a×b","To‘rtburchak yuzi"]];let cards=pairs.flatMap((p,i)=>[{v:p[0],id:i},{v:p[1],id:i}]).sort(()=>Math.random()-.5);matched=0;firstCard=null;lock=false;let area=document.getElementById("gameArea");area.innerHTML='<div class="row"><div><h3>🧩 Juftliklarni top</h3><p class="muted">Bir-biriga mos formula va nomni top.</p></div><span class="tag" id="matchCount">0 / 4</span></div><div class="memory-grid" id="matchGrid"></div>';cards.forEach((c,i)=>{let b=document.createElement("button");b.className="memory-card";b.textContent="?";b.dataset.id=c.id;b.dataset.value=c.v;b.onclick=()=>flipCard(b);document.getElementById("matchGrid").appendChild(b)})}
+function flipCard(b){if(lock||b.classList.contains("revealed")||b.classList.contains("matched"))return;b.textContent=b.dataset.value;b.classList.add("revealed");if(!firstCard){firstCard=b;return}if(firstCard.dataset.id===b.dataset.id){firstCard.classList.add("matched");b.classList.add("matched");firstCard=null;matched++;document.getElementById("matchCount").textContent=matched+" / 4";if(matched===4){state.xp+=30;state.coins+=20;save();toast("G‘olib! +30 XP va +20 coin 🪙");}}else{lock=true;let prev=firstCard;firstCard=null;setTimeout(()=>{prev.textContent="?";b.textContent="?";prev.classList.remove("revealed");b.classList.remove("revealed");lock=false},850)}}
+function startSpeed(){let n=0,score=0;let area=document.getElementById("gameArea");function draw(){if(n>=5){area.innerHTML=`<h3>⚡ Tezkor hisob tugadi!</h3><p>Natija: ${score} / 5</p><button class="btn" onclick="startSpeed()">Qayta o‘ynash</button>`;state.xp+=score*8;save();return}let a=Math.floor(Math.random()*9)+2,b=Math.floor(Math.random()*9)+2,op=n%2?"+":"×",ans=op==="+"?a+b:a*b;area.innerHTML=`<span class="tag">SAVOL ${n+1} / 5</span><h3 style="font-size:30px;text-align:center;margin:25px">${a} ${op} ${b} = ?</h3><input class="field" id="speedAns" type="number" placeholder="Javobni yoz..." style="max-width:220px;display:block;margin:auto;text-align:center"><button class="btn" style="display:block;margin:12px auto" id="speedCheck">Tekshirish</button><p class="muted" style="text-align:center">To‘g‘ri javoblar: ${score}</p>`;document.getElementById("speedCheck").onclick=()=>{let v=Number(document.getElementById("speedAns").value);if(document.getElementById("speedAns").value===""){toast("Javobni kiriting");return}state.attempts++;if(v===ans){score++;state.correct++;state.coins+=5;toast("To‘g‘ri! +5 coin 🪙")}else toast("To‘g‘ri javob: "+ans);save();n++;draw()}}area.innerHTML="<h3>⚡ Tezkor hisob</h3>";draw()}
+function addTask(){let n=document.getElementById("taskName").value.trim();if(!n){toast("Topshiriq nomini kiriting");return}let grade=document.getElementById("taskGrade").value,desc=document.getElementById("taskDesc").value;let box=document.getElementById("taskList");if(box.textContent.includes("Hozircha"))box.innerHTML="";let item=document.createElement("div");item.className="row";item.style.cssText="padding:12px 0;border-bottom:1px solid var(--line)";let info=document.createElement("div");let strong=document.createElement("b");strong.textContent=n;let small=document.createElement("div");small.className="muted";small.textContent=grade+" · "+desc;info.append(strong,small);let tag=document.createElement("span");tag.className="tag";tag.textContent="Yaratildi";item.append(info,tag);box.prepend(item);document.getElementById("taskName").value="";document.getElementById("taskDesc").value="";toast("Topshiriq saqlandi")}
+function resetStats(){if(confirm("Statistikani boshlang‘ich holatga qaytarasizmi?")){state.xp=120;state.correct=0;state.attempts=0;state.level=1;save();toast("Statistika yangilandi")}}
+
+const shopCatalog={
+ formula:{name:"Formula kartasi",cost:25,desc:"Kvadrat tenglama: D=b²−4ac; x=(−b±√D)/2a. Pifagor: a²+b²=c². Doira yuzi: S=πr²."},
+ hint:{name:"Aqlli ishora",cost:15,desc:"Masalani o‘qib, avval berilgan sonlar va topilishi kerak bo‘lgan kattalikni ajrat. Keyin mos formulani tanla."},
+ steps:{name:"Yechim yo‘riqnomasi",cost:35,desc:"1) Berilganlarni yoz. 2) Mos formulani tanla. 3) Sonlarni formulaga qo‘y. 4) Amallarni tartib bilan bajar. 5) Javob birligini tekshir."},
+ time:{name:"Vaqt bonusi",cost:20,desc:"Vaqt bonusi xarid qilindi. Keyingi tezkor hisob o‘yinida +20 soniya qo‘shimcha vaqt sifatida foydalanishing mumkin."},
+ retry:{name:"Ikkinchi imkoniyat",cost:30,desc:"Ikkinchi imkoniyat xarid qilindi. Keyingi testda xato qilgan savolingni qayta ishlash uchun foydalan."},
+ memory:{name:"Xotira to‘plami",cost:40,desc:"Algebra: (a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b². Geometriya: S=ab; P=2(a+b); Sdoira=πr²; a²+b²=c²."}
+};
+function buyItem(id,cost){
+ const item=shopCatalog[id];if(!item)return;
+ if(state.coins<cost){toast("Coin yetarli emas. O‘yinlarda g‘olib bo‘lib coin yig‘!");return}
+ state.coins-=cost;state.inventory[id]=(state.inventory[id]||0)+1;save();renderInventory();
+ const box=document.getElementById("shopResult");box.style.display="block";
+ box.innerHTML=`<div class="row"><h3>🎁 ${item.name} ochildi!</h3><span class="tag">Xarid muvaffaqiyatli</span></div><p class="muted">${item.desc}</p><button class="btn small" onclick="useItem('${id}')">Yordamchini ishlatish</button>`;
+ toast(item.name+" xarid qilindi!");
+}
+function renderInventory(){
+ const el=document.getElementById("inventory");if(!el)return;
+ const entries=Object.entries(state.inventory).filter(([k,v])=>v>0);
+ if(!entries.length){el.textContent="Hozircha yordamchi sotib olinmagan.";return}
+ el.innerHTML="";
+ entries.forEach(([id,count])=>{let item=shopCatalog[id],row=document.createElement("div");row.className="row";row.style.cssText="padding:10px 0;border-bottom:1px solid var(--line)";
+ let label=document.createElement("span");label.textContent=item.name+" × "+count;
+ let btn=document.createElement("button");btn.className="btn small";btn.textContent="Ishlatish";btn.onclick=()=>useItem(id);row.append(label,btn);el.append(row)});
+}
+function useItem(id){
+ if(!state.inventory[id]||state.inventory[id]<=0){toast("Bu yordamchi inventarda yo‘q.");return}
+ const item=shopCatalog[id];let box=document.getElementById("shopResult");box.style.display="block";
+ box.innerHTML=`<div class="row"><h3>✨ ${item.name}</h3><span class="tag">Yordamchi</span></div><p style="line-height:1.8">${item.desc}</p>`;
+ if(id==="time")box.innerHTML+=`<p class="muted">Bonus tezkor hisob o‘yinida qo‘llanadi. (Prototipda o‘yin raundi soddalashtirilgan.)</p>`;
+ if(id==="retry")box.innerHTML+=`<p class="muted">Masala yoki testni qayta ko‘rib, yechimini tushunishga yordam beradi.</p>`;
+ state.inventory[id]--;save();renderInventory();
+}
+\n
+function buyItem(key,cost){
+ if(state.coins<cost){toast("Coin yetarli emas. O‘yinlarda qatnashib coin yig‘!");return}
+ const items={hint:"Maslahat kartasi",sheet:"Formula tezkor varaqasi",steps:"Yechim bosqichlari",badge:"Maxsus profil belgisi",practice:"Qo‘shimcha mashq to‘plami",time:"Vaqt bonusi"};
+ state.coins-=cost;state.inventory.push({key,name:items[key]});save();renderInventory();toast(items[key]+" xarid qilindi!");
+}
+function renderInventory(){
+ const box=document.getElementById("inventory");if(!box)return;
+ if(!state.inventory.length){box.textContent="Hozircha xarid yo‘q.";return}
+ box.innerHTML=state.inventory.map((x,i)=>`<div class="row" style="padding:9px 0;border-bottom:1px solid var(--line)"><span>🎁 ${x.name}</span><span class="tag">Xarid #${i+1}</span></div>`).join("");
+}
+function activatePremium(){
+ if(state.premium){toast("Premium demo allaqachon faollashtirilgan.");return}
+ state.premium=true;save();document.getElementById("premiumStatus").textContent="PREMIUM";document.getElementById("premiumStatus").style.color="var(--#ffffff)";document.getElementById("premiumText").textContent="Premium demo rejimi faol. Barcha ko‘rsatilgan premium imkoniyatlarini sinab ko‘r.";toast("Premium demo faollashtirildi!");
+}
+function solveExample(){
+ const out=document.getElementById("solverOutput");const raw=document.getElementById("solverInput").value.trim().replace(/\s/g,"");
+ if(!state.premium){out.innerHTML='<div class="feedback" style="background:#171717;color:#ffffff">Bu yordamchi Premium demo faollashtirilgandan keyin ishlaydi.</div>';return}
+ let m=raw.match(/^([+-]?\d*)x([+-]\d+)=([+-]?\d+)$/i);
+ if(m){let a=m[1]===""||m[1]==="+"?1:m[1]==="-"?-1:Number(m[1]),b=Number(m[2]),c=Number(m[3]);if(!a){out.textContent="Bu misol uchun koeffitsiyent nol bo‘la olmaydi.";return}let x=(c-b)/a;out.innerHTML=`<div class="feedback"><b>Yechish bosqichlari</b><br>1. ${a}x ${b>=0?"+ "+b:"− "+Math.abs(b)} = ${c}<br>2. ${a}x = ${c-b}<br>3. x = (${c-b}) / ${a}<br><b>Javob: x = ${Number.isInteger(x)?x:x.toFixed(3)}</b></div>`;return}
+ let pct=raw.match(/^(\d+(?:\.\d+)?)ning(\d+(?:\.\d+)?)foizi$/i);
+ if(pct){let n=Number(pct[1]),v=Number(pct[2]),r=n*v/100;out.innerHTML=`<div class="feedback">${n} × ${v} / 100 = <b>${r}</b></div>`;return}
+ out.innerHTML='<div class="feedback" style="background:#171717;color:#ffffff">Hozircha chiziqli tenglama (masalan, 2x+6=14) formatini qo‘llab-quvvatlaydi. Boshqa misollar uchun formula kutubxonasidan foydalan.</div>';
+}
+
+renderFormulas();renderQ();updateStats();renderInventory();if(state.premium){document.getElementById("premiumStatus").textContent="PREMIUM";document.getElementById("premiumStatus").style.color="var(--#ffffff)";document.getElementById("premiumText").textContent="Premium demo rejimi faol."}renderInventory();
+</script>
+</body></html>
